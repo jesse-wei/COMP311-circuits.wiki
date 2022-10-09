@@ -1,10 +1,10 @@
 First, download [Digital](https://github.com/hneemann/Digital).
 
-On Windows, just open `Digital.exe`.
+On Windows, just opening `Digital.exe` should suffice. You may want to read the below anyway, as it may prove convenient.
 
-Otherwise (macOS/Linux), follow these instructions.
+For macOS/Linux, follow these instructions.
 
---
+---
 
 The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings if you're on macOS. You'll also be able to open Digital from anywhere instead of having to navigate to it.
 
