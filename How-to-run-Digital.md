@@ -24,7 +24,7 @@ As an aside, this is also convenient for MARS (for MIPS later in the course) sin
 
 #### Bonus
 ---
-Since we're already on the topic, these might come in handy throughout the semester as well.
+Since we're already on the topic, these pro tips might come in handy as well.
 
 `open .` opens the current directory in Finder.
 
