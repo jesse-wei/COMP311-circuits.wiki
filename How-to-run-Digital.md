@@ -2,13 +2,13 @@ First, download [Digital](https://github.com/hneemann/Digital).
 
 On Windows, just opening `Digital.exe` should suffice. You may want to read the below anyway, as it may prove convenient.
 
-For macOS/Linux, follow these instructions.
+For macOS/Linux, follow these instructions. These instructions assume that you are using `zsh` (Z shell), which is the default on macOS.
 
 ---
 
 The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings if you're on macOS. You'll also be able to open Digital from anywhere instead of having to navigate to it.
 
-You can run Digital in the terminal with `java -jar Digital.jar`, which bypasses Mac's security settings (stay safe!). This command accepts a command line argument - the `.dig` file you want to open.
+You can run Digital in the terminal with `java -jar Digital.jar`, which bypasses Mac's security settings (stay safe!). This command accepts a command line argument: the `.dig` file you want to open.
 
 Let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` into your hidden `~/.zshrc` file (you can use `vim ~/.zshrc` to edit/create it). Save and type `source ~/.zshrc` or restart the terminal.
 
