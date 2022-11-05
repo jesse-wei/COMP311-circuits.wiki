@@ -28,11 +28,13 @@ As an aside, this is also convenient for MARS (for MIPS later in the course) sin
 
 The only problem with the above approach is that when you run Digital or MARS from the shell, then that shell becomes unusable until the Java program terminates, as shown in the above screenshots. If you still want to use the terminal, then you'd have to open another one, which is inconvenient.
 
-We can resolve this by using a terminal multiplexer such as [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane.
+We can resolve this by using a terminal multiplexer such as [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane. Click the above to see how to use tmux (super easy, only 4 commands).
 
 <img width="648" alt="image" src="https://user-images.githubusercontent.com/69875698/200117173-fc01bf93-bc24-481d-996a-a062b830b07c.png">
 
-#### Bonus
+On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmux`.
+
+### Bonus
 
 Since we're already on the topic, these pro tips might come in handy as well.
 
