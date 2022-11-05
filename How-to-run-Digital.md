@@ -26,18 +26,37 @@ As an aside, this is also convenient for MARS (for MIPS later in the course) sin
 
 ### tmux
 
-The only problem with the above approach is that when you run Digital or MARS from the shell, then that shell becomes unusable until the Java program terminates, as shown in the above screenshots. If you still want to use the terminal, then you'd have to open another one, which is inconvenient.
+The only problem with the above approach is that when you run Digital or MARS from the shell, then that shell becomes unusable until the Java program terminates, as shown in the above screenshot. If you want to use the terminal, then you'd have to open another one, which is inconvenient.
 
-We can resolve this by using a terminal multiplexer such as [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane. Click the above to see how to use tmux (super easy, only 4 commands).
+We can resolve this by using a terminal multiplexer such as [tmux](https://github.com/tmux/tmux/wiki). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane. Click [this link](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) or read below to learn how to use tmux (super easy, 7 commands).
 
 <img width="648" alt="image" src="https://user-images.githubusercontent.com/69875698/200117173-fc01bf93-bc24-481d-996a-a062b830b07c.png">
 
-On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmux`.
+On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmux`. Run it with the `tmux` command.
+
+#### tmux commands
+
+<C-b> means control + b. This is the prefix of most tmux commands I show below.
+
+- <C-b> + c
+    - Create new window
+- <C-b> + n
+    - Switch to next window
+- <C-b> + p
+    - Switch to previous window
+- <C-b> + [0-9]
+    - Switch to a specific window
+- <C-d>
+    - Close current window
+- <C-b> + %
+    - Split current pane vertically (left and right pane)
+- <C-b> + "
+    - Split current pane horizontally (top and bottom pane)
 
 ### Bonus
 
 Since we're already on the topic, these pro tips might come in handy as well.
 
-`open .` opens the current directory in Finder.
+`open .` opens the current working directory in Finder.
 
 You can drag a folder from Finder into the terminal to paste its absolute path (e.g. so you can easily `cd` to it).
