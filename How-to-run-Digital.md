@@ -36,22 +36,22 @@ On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmu
 
 #### tmux commands
 
-<C-b> means control + b. This is the prefix of most tmux commands I show below.
+`<C-b>` means control + b. This is the prefix of most tmux commands I show below.
 
-- <C-b> + c
-    - Create new window
-- <C-b> + n
-    - Switch to next window
-- <C-b> + p
-    - Switch to previous window
-- <C-b> + [0-9]
-    - Switch to a specific window
-- <C-d>
-    - Close current window
-- <C-b> + %
-    - Split current pane vertically (left and right pane)
-- <C-b> + "
-    - Split current pane horizontally (top and bottom pane)
+* `<C-b> + c`
+    * Create new window
+* `<C-b> + n`
+    * Switch to next window
+* `<C-b> + p`
+    * Switch to previous window
+* `<C-b> + [0-9]`
+    * Switch to a specific window
+* `<C-d>`
+    * Close current window
+* `<C-b> + %`
+    * Split current pane vertically (left and right pane)
+* `<C-b> + "`
+    * Split current pane horizontally (top and bottom pane)
 
 ### Bonus
 
