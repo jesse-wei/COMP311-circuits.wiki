@@ -1,3 +1,3 @@
 ### Table of Contents
 
-1. [How to run digital](../How-to-run-Digital)
+1. [How to run digital](How-to-run-Digital)
