@@ -1,3 +1,3 @@
-# TODO
-* Add T and JK flip flop design
-    * This is out of scope of COMP311, likely covered in COMP541 (Digital Logic) though
+### Table of Contents
+
+1. [How to run digital](../How-to-run-Digital)
