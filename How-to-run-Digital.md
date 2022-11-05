@@ -1,10 +1,12 @@
 First, download [Digital](https://github.com/hneemann/Digital).
 
-On Windows, just opening `Digital.exe` should suffice. You may want to read the below anyway, as it may prove convenient.
+### Windows
 
-For macOS/Linux, follow these instructions. These instructions assume that you are using `zsh` (Z shell), which is the default on macOS.
+On Windows, running (double click) `Digital.exe` will work. You may want to read the below anyway, as it may prove convenient.
 
----
+### macOS/Linux
+
+These instructions assume that you are using `zsh` (Z shell), which is the default on macOS.
 
 The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings if you're on macOS. You'll also be able to open Digital from anywhere instead of having to navigate to it.
 
@@ -20,10 +22,18 @@ You can open lab files directly using that alias as long as zsh (Mac's default) 
 
 ![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/81729d96-53c6-43db-a929-2e816f1768c4/image.png)
 
-As an aside, this is also convenient for MARS (for MIPS later in the course) since it's also a Java application, but a command like the one above doesn't seem to be able to open files directly.
+As an aside, this is also convenient for MARS (for MIPS later in the course) since it's also a Java application, but a command like the one above doesn't open files directly.
+
+### tmux
+
+The only problem with the above approach is that when you run Digital or MARS from the shell, then that shell becomes unusable until the Java program terminates, as shown in the above screenshots. If you still want to use the terminal, then you'd have to open another one, which is inconvenient.
+
+We can resolve this by using a terminal multiplexer such as [tmux](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane.
+
+<img width="648" alt="image" src="https://user-images.githubusercontent.com/69875698/200117173-fc01bf93-bc24-481d-996a-a062b830b07c.png">
 
 #### Bonus
----
+
 Since we're already on the topic, these pro tips might come in handy as well.
 
 `open .` opens the current directory in Finder.
