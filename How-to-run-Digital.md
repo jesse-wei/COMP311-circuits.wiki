@@ -16,7 +16,7 @@ No one wants to type `java -jar Digital.jar` every time, so let's make the comma
 
 For example, my `~/.zshrc` has `alias digital="java -jar ~/Desktop/School/old/22S/COMP311/Digital/Digital.jar"`
 
-You can open lab files directly using that alias as long as zsh (Mac's default) is your shell. You will not experience file creation nor discovery issues if you open Digital with this method.
+You can open lab files directly using this alias, like in the below screenshot.
 
 ![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/a8d71c20-bc54-4f4e-a9f3-7176d59942d6/image.png)
 
@@ -27,6 +27,8 @@ As an aside, this is also convenient for MARS (for MIPS later in the course) sin
 
 ### Optional
 
+The above commands are all you need to guarantee that you won't experience any Digital/MARS bugs throughout the semester. Below are some more tips for convenience.
+
 ---
 
 #### tmux
@@ -35,7 +37,7 @@ The only problem with the above approach is that when you run Digital or MARS fr
 
 We can resolve this by using [tmux](https://github.com/tmux/tmux/wiki). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane. Click [this link](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) or read below to learn how to use tmux (super easy, 7 commands).
 
-<img width="648" alt="image" src="https://user-images.githubusercontent.com/69875698/200117173-fc01bf93-bc24-481d-996a-a062b830b07c.png">
+![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/f3372bf9-a016-4a9a-a283-1e7eb81d4074/image.png)
 
 On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmux`. Run it with the `tmux` command.
 
