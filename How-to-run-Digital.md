@@ -12,9 +12,9 @@ The following method of running Digital will allow you to bypass Digital's occas
 
 You can run Digital in the terminal with `java -jar Digital.jar`. This command accepts a command line argument: the `.dig` file you want to open.
 
-No one wants to type `java -jar Digital.jar` every time, so let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` in your hidden zshrc file in your home (`~`) directory (use `vim ~/.zshrc` to edit/create it). For example, my zshrc has the line `alias digital="java -jar ~/Documents/GitHub/COMP311-FA22/Digital.jar"`. 
+No one wants to type `java -jar Digital.jar` every time, so let's make the command shorter by aliasing it. Add the line `alias digital="java -jar <absolute-path-to-your-digital-jar-file>"` to your hidden zshrc file in your home directory (`~/`). Use `vim ~/.zshrc` to edit/create the file. For example, my zshrc has the line `alias digital="java -jar ~/Documents/GitHub/COMP311-FA22/Digital.jar"`. 
 
-After doing the above, save the file, then restart the terminal.
+After doing the above, save the file, then restart your terminal.
 
 You can open lab files directly using this alias, like in the below screenshot.
 
@@ -22,7 +22,7 @@ You can open lab files directly using this alias, like in the below screenshot.
 
 ![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/81729d96-53c6-43db-a929-2e816f1768c4/image.png)
 
-As an aside, this is also convenient for MARS (for MIPS later in the course) since it's also a Java application, but a command like the one above doesn't open files directly.
+This is also convenient for [MARS](https://courses.missouristate.edu/kenvollmar/mars/download.htm) (for coding in MIPS assembly later in the course) since it's also a Java application, but a command like the one above doesn't open files directly. Regardless, I recommend setting up an alias for `Mars4_5.jar` now since it'll allow you to start the application from anywhere.
 
 
 ### Optional
