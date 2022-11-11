@@ -14,7 +14,7 @@ You can run Digital in the terminal with `java -jar Digital.jar`, which bypasses
 
 No one wants to type `java -jar Digital.jar` every time, so let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` in your hidden `~/.zshrc` file (you can use `vim ~/.zshrc` to edit/create it). Save, then restart the terminal.
 
-For example, my `~/.zshrc` has `alias digital="java -jar ~/Desktop/School/old/22S/COMP311/Digital/Digital.jar"`
+For example, my `~/.zshrc` has the line `alias digital="java -jar ~/Documents/GitHub/COMP311-FA22/Digital.jar"`.
 
 You can open lab files directly using this alias, like in the below screenshot.
 
