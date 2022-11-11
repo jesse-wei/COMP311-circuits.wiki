@@ -6,15 +6,15 @@ On Windows, running (double click) `Digital.exe` will work. You may want to read
 
 ### macOS/Linux
 
-These instructions assume that you are using `zsh` (Z shell), which is the default on macOS.
+These instructions assume that you're using `zsh` (Z shell), which is the default on macOS.
 
-The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings. You'll also be able to open Digital from anywhere and won't have to navigate to it.
+The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings (stay safe!). You'll also be able to open Digital from anywhere and won't have to navigate to it.
 
-You can run Digital in the terminal with `java -jar Digital.jar`, which bypasses Mac's security settings (stay safe!). This command accepts a command line argument: the `.dig` file you want to open.
+You can run Digital in the terminal with `java -jar Digital.jar`. This command accepts a command line argument: the `.dig` file you want to open.
 
-No one wants to type `java -jar Digital.jar` every time, so let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` in your hidden `~/.zshrc` file (you can use `vim ~/.zshrc` to edit/create it). Save, then restart the terminal.
+No one wants to type `java -jar Digital.jar` every time, so let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` in your hidden zshrc file in your home (`~`) directory (use `vim ~/.zshrc` to edit/create it). For example, my zshrc has the line `alias digital="java -jar ~/Documents/GitHub/COMP311-FA22/Digital.jar"`. 
 
-For example, my `~/.zshrc` has the line `alias digital="java -jar ~/Documents/GitHub/COMP311-FA22/Digital.jar"`.
+After doing the above, save the file, then restart the terminal.
 
 You can open lab files directly using this alias, like in the below screenshot.
 
