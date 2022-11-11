@@ -24,10 +24,9 @@ You can open lab files directly using this alias, like in the below screenshot.
 
 This is also convenient for [MARS](https://courses.missouristate.edu/kenvollmar/mars/download.htm) (for coding in MIPS assembly later in the course) since it's also a Java application, but a command like the one above doesn't open files directly. Regardless, I recommend setting up an alias for `Mars4_5.jar` now since it'll allow you to start the application from anywhere.
 
+The above commands are all you need to guarantee that you won't experience any Digital/MARS bugs throughout the semester. Below are some more tips for convenience.
 
 ### Optional
-
-The above commands are all you need to guarantee that you won't experience any Digital/MARS bugs throughout the semester. Below are some more tips for convenience.
 
 ---
 
