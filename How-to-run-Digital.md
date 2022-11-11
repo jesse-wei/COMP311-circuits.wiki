@@ -8,15 +8,15 @@ On Windows, running (double click) `Digital.exe` will work. You may want to read
 
 These instructions assume that you are using `zsh` (Z shell), which is the default on macOS.
 
-The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings if you're on macOS. You'll also be able to open Digital from anywhere instead of having to navigate to it.
+The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings. You'll also be able to open Digital from anywhere and won't have to navigate to it.
 
 You can run Digital in the terminal with `java -jar Digital.jar`, which bypasses Mac's security settings (stay safe!). This command accepts a command line argument: the `.dig` file you want to open.
 
-Let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` into your hidden `~/.zshrc` file (you can use `vim ~/.zshrc` to edit/create it). Save and type `source ~/.zshrc` or restart the terminal.
+No one wants to type `java -jar Digital.jar` every time, so let's make the command shorter by aliasing it. Put the line `alias digital="java -jar <absolute-path-to-your-digital-file.jar>"` in your hidden `~/.zshrc` file (you can use `vim ~/.zshrc` to edit/create it). Save, then restart the terminal.
 
 For example, my `~/.zshrc` has `alias digital="java -jar ~/Desktop/School/old/22S/COMP311/Digital/Digital.jar"`
 
-You can open lab files directly using that alias as long as zsh (Mac's default) is your shell.
+You can open lab files directly using that alias as long as zsh (Mac's default) is your shell. You will not experience file creation nor discovery issues if you open Digital with this method.
 
 ![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/a8d71c20-bc54-4f4e-a9f3-7176d59942d6/image.png)
 
@@ -24,11 +24,16 @@ You can open lab files directly using that alias as long as zsh (Mac's default) 
 
 As an aside, this is also convenient for MARS (for MIPS later in the course) since it's also a Java application, but a command like the one above doesn't open files directly.
 
-### tmux
+
+### Optional
+
+---
+
+#### tmux
 
 The only problem with the above approach is that when you run Digital or MARS from the shell, then that shell becomes unusable until the Java program terminates, as shown in the above screenshot. If you want to use the terminal, then you'd have to open another one, which is inconvenient.
 
-We can resolve this by using a terminal multiplexer such as [tmux](https://github.com/tmux/tmux/wiki). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane. Click [this link](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) or read below to learn how to use tmux (super easy, 7 commands).
+We can resolve this by using [tmux](https://github.com/tmux/tmux/wiki). As you can see in the below screenshot, I'm able to use my terminal normally in the left pane while simultaneously having two Java programs running in additional windows (bottom left) and on the right pane. Click [this link](https://www.hamvocke.com/blog/a-quick-and-easy-guide-to-tmux/) or read below to learn how to use tmux (super easy, 7 commands).
 
 <img width="648" alt="image" src="https://user-images.githubusercontent.com/69875698/200117173-fc01bf93-bc24-481d-996a-a062b830b07c.png">
 
@@ -53,7 +58,7 @@ On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmu
 * `<C-b> + "`
     * Split current pane horizontally (top and bottom pane)
 
-### Bonus
+#### Bonus
 
 Since we're already on the topic, these pro tips might come in handy as well.
 
