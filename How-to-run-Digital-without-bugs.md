@@ -8,7 +8,7 @@ On Windows, running (double click) `Digital.exe` will work. You may want to read
 
 These instructions assume that you're using `zsh` (Z shell), which is the default on macOS.
 
-The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches as well as macOS's security settings (stay safe!). You'll also be able to open Digital from anywhere and won't have to navigate to it.
+The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches (Open menu may not show your .dig files) as well as macOS's security settings (stay safe!). You'll also be able to open Digital from anywhere and won't have to navigate to it.
 
 You can run Digital in the terminal with `java -jar Digital.jar`. This command accepts a command line argument: the `.dig` file you want to open.
 
@@ -24,7 +24,7 @@ You can open lab files directly using this alias, like in the below screenshot.
 
 This is also convenient for [MARS](https://courses.missouristate.edu/kenvollmar/mars/download.htm) (for coding in MIPS assembly later in the course) since it's also a Java application, but a command like the one above doesn't open files directly. Regardless, I recommend setting up an alias for `Mars4_5.jar` now since it'll allow you to start the application from anywhere.
 
-Now you're done! The above commands are all you need to guarantee that you won't experience any Digital/MARS bugs throughout the semester. 
+Now you're done! The above commands are all you need to guarantee that you won't experience any Digital/MARS file discovery bugs throughout the semester. 
 
 Below are some more tips for convenience, but they're not necessary.
 
