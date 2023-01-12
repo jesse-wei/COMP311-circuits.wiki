@@ -1,3 +1,3 @@
 ### Table of Contents
 
-1. [How to run Digital](How-to-run-Digital-without-bugs)
+1. [How to run Digital without bugs](How-to-run-Digital-without-bugs)
