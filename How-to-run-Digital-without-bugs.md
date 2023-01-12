@@ -8,7 +8,7 @@ On Windows, running (double click) `Digital.exe` will work. You may want to read
 
 These instructions assume that you're using `zsh` (Z shell), which is the default on macOS.
 
-The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches (Open menu may not show your .dig files) as well as macOS's security settings (stay safe!). You'll also be able to open Digital from anywhere and won't have to navigate to it.
+The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches (Open menu may not show your `.dig` files) as well as macOS's security settings (stay safe!). You'll also be able to open Digital from anywhere and won't have to navigate to it.
 
 You can run Digital in the terminal with `java -jar Digital.jar`. This command accepts a command line argument: the `.dig` file you want to open.
 
