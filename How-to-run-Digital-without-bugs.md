@@ -22,7 +22,7 @@ You can open lab files directly using this alias, like in the below screenshot.
 
 ![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/81729d96-53c6-43db-a929-2e816f1768c4/image.png)
 
-This is also convenient for [MARS](https://courses.missouristate.edu/kenvollmar/mars/download.htm) (for coding in MIPS assembly later in the course) since it's also a Java application, but a command like the one above doesn't open files directly. Regardless, I recommend setting up an alias for `Mars4_5.jar` now since it'll allow you to start the application from anywhere.
+This is also convenient for [MARS](https://courses.missouristate.edu/kenvollmar/mars/download.htm) (for coding in MIPS assembly later in the course) since it's also a Java application. However, `java -jar Mars4_5.jar` doesn't accept command line arguments, so files can't be opened from the command line. Regardless, I recommend setting up a similar alias for `Mars4_5.jar` now (use `java -jar Mars4_5.jar` since there isn't a shell script) since it'll allow you to start the application from anywhere.
 
 Now you're done! The above commands are all you need to guarantee that you won't experience any Digital/MARS file discovery bugs throughout the semester. 
 
