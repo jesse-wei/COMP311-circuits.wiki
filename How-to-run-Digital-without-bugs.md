@@ -24,7 +24,9 @@ You can open lab files directly using this alias, like in the below screenshot.
 
 This is also convenient for [MARS](https://courses.missouristate.edu/kenvollmar/mars/download.htm) (for coding in MIPS assembly later in the course) since it's also a Java application, but a command like the one above doesn't open files directly. Regardless, I recommend setting up an alias for `Mars4_5.jar` now since it'll allow you to start the application from anywhere.
 
-The above commands are all you need to guarantee that you won't experience any Digital/MARS bugs throughout the semester. Below are some more tips for convenience.
+Now you're done! The above commands are all you need to guarantee that you won't experience any Digital/MARS bugs throughout the semester. 
+
+Below are some more tips for convenience, but they're not necessary.
 
 ### Optional
 
@@ -42,7 +44,7 @@ On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmu
 
 #### tmux commands
 
-`<C-b>` means control + b. This is the prefix of most tmux commands I show below.
+`<C-b>` means control + b. This is the prefix of most tmux commands below.
 
 * `<C-b> + c`
     * Create new window
@@ -61,7 +63,7 @@ On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmu
 
 #### Bonus
 
-Since we're already on the topic, these pro tips might come in handy as well.
+These tips might come in handy as well.
 
 `open .` opens the current working directory in Finder.
 
