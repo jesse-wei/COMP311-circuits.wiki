@@ -10,9 +10,9 @@ These instructions assume that you're using `zsh` (Z shell), which is the defaul
 
 The following method of running Digital will allow you to bypass Digital's occasional file discovery glitches (Open menu may not show your `.dig` files) as well as macOS's security settings (stay safe!). You'll also be able to open Digital from anywhere and won't have to navigate to it.
 
-You can start Digital from the terminal by running the `Digital.sh` shell script in the Digital folder. Assuming you're in your Digital directory, you can run Digital with `./Digital.sh`. This command accepts a command line argument: the `.dig` file you want to open.
+You can start Digital from the terminal by running the `Digital.sh` shell script in the Digital folder. Start Digital with `./Digital.sh` (after you `cd` to your Digital folder). This command accepts a command line argument: the `.dig` file you want to open.
 
-You don't want to have to `cd` to your Digital folder every time, so let's make the command shorter by aliasing it. Add the line `alias digital="<path-to-Digital-folder>/Digital.sh"` to your hidden zshrc file in your home directory (`~/`). Use `vim ~/.zshrc` to edit/create the file. For example, my zshrc has the line `alias digital="~/Documents/GitHub/COMP311-FA22/Digital/Digital.sh"`. 
+You don't want to have to `cd` to your Digital folder every time, so make the command shorter by aliasing it. Add the line `alias digital="<path-to-Digital-folder>/Digital.sh"` to your hidden zshrc file in your home directory (`~/`). Use `vim ~/.zshrc` to edit/create the file. For example, my zshrc has the line `alias digital="~/Documents/GitHub/COMP311-FA22/Digital/Digital.sh"`.
 
 After doing the above, save the file, then restart your terminal.
 
