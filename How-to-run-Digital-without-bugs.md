@@ -61,7 +61,7 @@ On macOS, use [Homebrew](https://brew.sh) to install tmux with `brew install tmu
 * `<C-b> + "`
     * Split current pane horizontally (top and bottom pane)
 
-#### Bonus
+#### Bonus macOS tips
 
 These tips might come in handy as well.
 
