@@ -16,7 +16,7 @@ You don't want to have to `cd` to your Digital folder every time, so make the co
 
 After doing the above, save the file, then restart your terminal.
 
-You can open lab files directly using this alias, like in the below screenshot.
+You can open lab files directly using this alias, like in the below screenshot. If your Open menu is bugged (can't see `.dig` files), then you must open `.dig` files this way.
 
 ![image.png](https://campuspro-uploads.s3.us-west-2.amazonaws.com/ab3a46a7-7b42-43b8-84cb-efc83b6f15ae/a8d71c20-bc54-4f4e-a9f3-7176d59942d6/image.png)
 
